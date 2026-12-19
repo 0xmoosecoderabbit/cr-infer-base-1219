@@ -1,0 +1,12 @@
+[
+  {
+    "directory": "/home/jailuser/git",
+    "arguments": [
+      "clang",
+      "-c",
+      "probe.c"
+    ],
+    "file": "probe.c",
+    "output": "probe.o"
+  }
+]
